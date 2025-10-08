@@ -33,9 +33,9 @@
 
 ```bash
 # Скачайте скрипт
-wget https://your-url/mawari_setup.sh
+wget https://github.com/Yulik7331/Mawari/blob/main/mawari.sh
 # или
-curl -O https://your-url/mawari_setup.sh
+curl -O https://github.com/Yulik7331/Mawari/blob/main/mawari.sh
 
 # Сделайте исполняемым
 chmod +x mawari_setup.sh
